@@ -43,11 +43,18 @@ Assets/_Scripts
 
 └── Containers      # spawning of enemies and world objects
 
+
 Roadmap
+
 [ ] Player attack and enemy attacks
+
 [ ] Food counter UI and game over
+
 [ ] Moving to the next level through the exit
+
 [ ] Smarter enemy movement (towards the player)
+
+
 How to run
 Open the project in Unity 6000.5.9f1.
 Open Assets/Scenes/SampleScene.unity.
