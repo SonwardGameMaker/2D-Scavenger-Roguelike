@@ -9,10 +9,9 @@ Gameplay
 
 The player moves around a grid one step per turn. After the player moves, every enemy takes its turn.
 
-Food restores the player's food supply.
-Weeds block the way. Hit them several times to break them; their sprite changes when they are damaged.
-Exit ends the level.
-Enemies (zombies) move in a random direction each turn.
+- Food restores the player's food supply.
+- Weeds block the way. Hit them several times to break them; their sprite changes when they are damaged.
+- Enemies (zombies) move in a random direction each turn.
 
 Enemies, food and weeds are placed randomly on free cells when the level starts.
 
