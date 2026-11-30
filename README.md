@@ -16,17 +16,20 @@ The player moves around a grid one step per turn. After the player moves, every 
 Enemies, food and weeds are placed randomly on free cells when the level starts.
 
 Controls
+
 Key	Action
 W A S D	Move / interact with the object in that direction
+
 Features
-Turn system that runs the player's and enemies' turns in a coroutine loop
-Logical grid (game state) kept separate from the visual grid (sprites)
-Interactable objects through a common IInteractable interface
-Random placement of enemies and objects on free cells
-Pixel-perfect camera fitted to the grid
-Idle and attack animations for the player and zombies
-New Input System
-Project structure
+
+- Turn system that runs the player's and enemies' turns in a coroutine loop
+- Logical grid (game state) kept separate from the visual grid (sprites)
+- Interactable objects through a common IInteractable interface
+- Random placement of enemies and objects on free cells
+- Pixel-perfect camera fitted to the grid
+- Idle and attack animations for the player and zombies
+- New Input System
+- Project structure
 
 Each game system has its own manager (grid, characters, world objects, turns, input, enemy AI, camera). Managers talk to each other through interfaces, and GameManager initializes them in one place and starts the game.
 
