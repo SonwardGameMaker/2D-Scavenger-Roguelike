@@ -31,14 +31,18 @@ Features
 - New Input System
 - Project structure
 
-Each game system has its own manager (grid, characters, world objects, turns, input, enemy AI, camera). Managers talk to each other through interfaces, and GameManager initializes them in one place and starts the game.
-
 Assets/_Scripts
+
 ├── Managers        # GameManager, GridManager, TurnManager, InputManager, BotAiManager, ...
+
 ├── Grid            # LogicalGrid, VisualGrid, ObjectMover, grid interfaces
+
 ├── Characters      # Player, Enemy
+
 ├── WorldObjects    # Food, Weed, Exit, IInteractable
+
 └── Containers      # spawning of enemies and world objects
+
 Roadmap
 [ ] Player attack and enemy attacks
 [ ] Food counter UI and game over
