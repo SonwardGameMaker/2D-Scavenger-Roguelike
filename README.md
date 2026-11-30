@@ -1,4 +1,6 @@
 2D Scavenger Roguelike
+
+
 <img width="479" height="477" alt="image" src="https://github.com/user-attachments/assets/6ea3c32d-2932-4ec9-a859-03814d058d11" />
 
 A turn-based 2D roguelike on a grid, made in Unity with C#. Work in progress.
