@@ -2,5 +2,5 @@
 
 public interface IDamagable
 {
-    public void LooseFood(int amount);
+    public void TakeDamage(int amount);
 }

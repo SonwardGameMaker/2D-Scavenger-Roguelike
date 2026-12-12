@@ -506,7 +506,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 6.34375
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -711,7 +711,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraManager
   _camera: {fileID: 519420031}
-  _pixelPerfectCamera: {fileID: 519420033}
   _pixelPerUnit: 32
 --- !u!1 &677108367
 GameObject:
@@ -962,6 +961,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8dff1d59905c95d4ab7ffe7544d65b2a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
+--- !u!212 &1579903452 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8445924007883247092, guid: 71aa3e6cbfd9c5d42a18e1e41061c421, type: 3}
+  m_PrefabInstance: {fileID: 7139547254788623554}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1695129026
 GameObject:
   m_ObjectHideFlags: 0
@@ -1261,6 +1265,14 @@ PrefabInstance:
     - target: {fileID: 4481215002518419987, guid: 71aa3e6cbfd9c5d42a18e1e41061c421, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 7937012161371050479, guid: 71aa3e6cbfd9c5d42a18e1e41061c421, type: 3}
+      propertyPath: _spriteRenderer
+      value: 
+      objectReference: {fileID: 1579903452}
+    - target: {fileID: 8445924007883247092, guid: 71aa3e6cbfd9c5d42a18e1e41061c421, type: 3}
+      propertyPath: m_FlipX
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

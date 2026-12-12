@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 208086769807296107}
   - component: {fileID: 3280450635350438640}
   - component: {fileID: 5834623009394483360}
+  - component: {fileID: 1117101982758803145}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -106,6 +107,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91c816ef1c6dd594a965586cafa49127, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  _controlls: {fileID: 1117101982758803145}
 --- !u!95 &5834623009394483360
 Animator:
   serializedVersion: 7
@@ -128,3 +130,16 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1117101982758803145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3376044096326972427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b9615cbbf1827546b47d72c4eda211a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Controlls
+  _spriteRenderer: {fileID: 208086769807296107}

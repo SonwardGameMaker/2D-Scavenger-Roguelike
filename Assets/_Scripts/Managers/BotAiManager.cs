@@ -36,6 +36,15 @@ public class BotAiManager : MonoBehaviour, IAiController
 
         foreach (Vector2Int direction in directions)
         {
+            if (direction.x == -1)
+            {
+                _current.Controlls.FlipX = false;
+            }
+            else if (direction.x == 1)
+            {
+                _current.Controlls.FlipX = true;
+            }
+
             if (_characterMoving.TryMoveGridObject(direction, _current, out IGridEntity collision))
             {
                 return true;
