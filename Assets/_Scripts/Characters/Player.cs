@@ -3,6 +3,7 @@
 public class Player : MonoBehaviour, IGridEntity, IDamagable
 {
     [SerializeField] private int _startingFood;
+    [SerializeField] private int _damage = 1;
 
     int _foodCount;
 
@@ -21,10 +22,11 @@ public class Player : MonoBehaviour, IGridEntity, IDamagable
             // invoke UI change event
         }
     }
-
     public GameObject GameObject { get => gameObject; }
+    public int Damage { get => _damage; }
 
-    public void LooseFood(int amount)
+    // Public Methods
+    public void TakeDamage(int amount)
     {
         int newCount = _foodCount - amount;
 

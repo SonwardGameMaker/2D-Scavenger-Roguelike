@@ -8,21 +8,27 @@ public class InputManager : MonoBehaviour, IPlayerController
     private Player _player;
     private IGridObjectMoving _characterMoving;
 
+    private Animator _playerAnimator;
+    private Controlls _controlls;
+
     private bool _playersTurn;
 
     public void Init(IGridObjectMoving characterMoving, ICharacterContainer characterContainer)
     {
         _player = characterContainer.Player;
 
+        _playerAnimator = _player.gameObject.GetComponent<Animator>();
+        _controlls = _player.gameObject.GetComponent<Controlls>();
+
         _characterMoving = characterMoving;
 
         _playersTurn = false;
     }
 
+    // Public Methods
     public IEnumerator PlayersTurn()
     {
         _playersTurn = true;
-        // Debug.Log("Player's turn!");
 
         yield return new WaitUntil(() => !_playersTurn);
     }
@@ -40,9 +46,18 @@ public class InputManager : MonoBehaviour, IPlayerController
             return;
         }
 
+        if (direction.x == 1)
+        {
+            _controlls.FlipX = false;
+        }
+        else if (direction.x == -1)
+        {
+            _controlls.FlipX = true;
+        }
+
         if (_characterMoving.TryMoveGridObject(direction, _player, out IGridEntity collision))
         {
-            EndPlayerTurn();
+            
         }
         else if (collision != null && collision is IInteractable interactable)
         {
@@ -50,15 +65,30 @@ public class InputManager : MonoBehaviour, IPlayerController
             {
                 _characterMoving.TryMoveGridObject(direction, _player, out _);
             }
-
-
-            EndPlayerTurn();
         }
+        else if (collision != null && collision is IDamagable damagable)
+        {
+            StartCoroutine(Attack(damagable));
+        }
+
+        EndPlayerTurn();
     }
 
+
+    // Private Methods
     private void EndPlayerTurn()
     {
         _playersTurn = false;
-        // _turnManager.CurrentCharacterEndedTurn(_player);
+    }
+
+    private IEnumerator Attack(IDamagable damagable)
+    {
+        _playerAnimator.SetTrigger("Attack");
+
+        //yield return w
+
+        damagable.TakeDamage(_player.Damage);
+
+        yield return null;
     }
 }

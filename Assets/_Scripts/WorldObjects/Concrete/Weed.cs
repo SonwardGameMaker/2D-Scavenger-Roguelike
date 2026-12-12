@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-public class Weed : WorldObject, IInteractable
+public class Weed : WorldObject, IDamagable
 {
     [SerializeField] private Sprite _healthySprite;
     [SerializeField] private Sprite _damagedSprite;
@@ -13,9 +13,9 @@ public class Weed : WorldObject, IInteractable
 
     public int MaxHitPoints { get => _maxHitPoints; }
 
-    public InteractionResult Interact(Player player)
+    public void TakeDamage(int amount)
     {
-        _damageTaken += 1;
+        _damageTaken += amount;
 
         if (_damageTaken >= _breakPoint)
         {
@@ -26,10 +26,10 @@ public class Weed : WorldObject, IInteractable
         {
             Remove();
 
-            return new InteractionResult(true);
+            // return new InteractionResult(true);
         }
 
-        return InteractionResult.Default;
+        // return InteractionResult.Default;
     }
 
     public void ResetDamage()
